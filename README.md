@@ -109,9 +109,9 @@ A mobile social networking application with user interaction and real-time commu
   </a>
 </p>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Deshawa77&show_icons=true&hide_border=true&rank_icon=github)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Deshawa77&hide_border=true)
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=Deshawa77&show_icons=true&include_all_commits=true&hide_border=true&theme=transparent" alt="Deshawa's GitHub Stats" />
+</p>
 
 ---
 
