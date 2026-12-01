@@ -101,7 +101,13 @@ A mobile social networking application with user interaction and real-time commu
 
 ---
 
-### 📊 GitHub Statistics
+### 📊 Coding Activity
+
+<p align="left">
+  <a href="https://boot.dev/u/desh77" target="_blank">
+    <img src="https://api.boot.dev/v1/users/public/1d426117-d24c-4d7b-b274-7d3ae3e80f43/thumbnail" alt="Boot.dev profile card" width="450" />
+  </a>
+</p>
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Deshawa77&show_icons=true&hide_border=true&rank_icon=github)
 
